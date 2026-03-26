@@ -116,7 +116,7 @@ export default function Scene1Hero() {
             <p className="text-lg md:text-xl text-white/90 max-w-lg mt-8 font-light leading-relaxed drop-shadow-md"
                style={{ textShadow: '0 1px 10px rgba(0,0,0,0.5)' }}>
               Crafted to celebrate every moment of your journey. 
-              Exquisite jewellery for life's most precious occasions.
+              Exquisite jewellery for life&apos;s most precious occasions.
             </p>
           </div>
 
